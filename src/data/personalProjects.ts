@@ -25,8 +25,8 @@ Integrates professor ratings, grade distributions, and schedule planning into of
     {
         id: 'minecraft-moddev',
         title: 'Mod/Plugin Dev',
-        description: `Coded plugins, game modifications, and custom tools for Minecraft server networks and content creators, reaching over 17 million users and driving over 6.4 billion YouTube views. Developed a modular Minecraft server plugin enabling players to create, manage, and compete as in-game factions, with features like territory claiming, custom enemy AI, and resource management. Designed and implemented a backend architecture, including asynchronous operations, write-behind caching, and a robust SQL database layer, ensuring thread-safe player data management in a single-threaded server environment.`,
-        shortDescription: `Minecraft plugins reaching 17M+ users with 6.4B+ YouTube views across server networks.
+        description: `Coded plugins, game modifications, and custom tools for Minecraft server networks and content creators, reaching over 17.9 million users and driving over 7 billion YouTube views. Developed a modular Minecraft server plugin enabling players to create, manage, and compete as in-game factions, with features like territory claiming, custom enemy AI, and resource management. Designed and implemented a backend architecture, including asynchronous operations, write-behind caching, and a robust SQL database layer, ensuring thread-safe player data management in a single-threaded server environment.`,
+        shortDescription: `Minecraft plugins reaching 17.9M+ users with 7B+ YouTube views across server networks.
 Built faction system with advanced backend architecture handling asynchronous operations and SQL database management.`,
         image: '/images/projects/minecraft-moddev.png',
         technologies: ['Java', 'Gradle', 'Maven', 'SQL', 'APIs'],
@@ -137,8 +137,8 @@ Implemented game engine with turn management, draw/discard logic, and action car
     {
         id: 'earth-mobs',
         title: 'Earth Mobs',
-        description: `My first large-scale engineering project: a Java modification for Minecraft with over 340,000 downloads. I architected a procedural world-generation system and custom AI entity pathfinding, maintaining backward compatibility across 30+ game versions over a 5-year lifecycle. Managed an open-source workflow on GitHub, authoring Wikis and utilizing Issue Trackers to triage feedback for a community of 300+ users. Performed creative work in Blockbench to model and texture custom entities and game assets.`,
-        shortDescription: `Minecraft Forge mod expanding game content with 300K+ player downloads and 300+ GitHub community.
+        description: `My first large-scale engineering project: a Java modification for Minecraft with over 360,000 downloads. I architected a procedural world-generation system and custom AI entity pathfinding, maintaining backward compatibility across 30+ game versions over a 5-year lifecycle. Managed an open-source workflow on GitHub, authoring Wikis and utilizing Issue Trackers to triage feedback for a community of 300+ users. Performed creative work in Blockbench to model and texture custom entities and game assets.`,
+        shortDescription: `Minecraft Forge mod expanding game content with 360K+ player downloads and 300+ GitHub community.
 Developed AI pathfinding, entity interactions, and long-term community support infrastructure.`,
         image: '/images/projects/earth-mobs.png',
         technologies: [
