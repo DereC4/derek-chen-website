@@ -33,6 +33,11 @@ const Navbar: React.FC = () => {
                         </li>
                         <li className='hover:scale-110 duration-500'>
                             <span className='border-b-4 border-spacing-y-6 hover:border-primary border-spacing-8 duration-500 border-transparent px-1 inline'>
+                                <Link href='/#education'>Education</Link>
+                            </span>
+                        </li>
+                        <li className='hover:scale-110 duration-500'>
+                            <span className='border-b-4 border-spacing-y-6 hover:border-primary border-spacing-8 duration-500 border-transparent px-1 inline'>
                                 <Link href='/#projects'>Projects</Link>
                             </span>
                         </li>
@@ -50,7 +55,7 @@ const Navbar: React.FC = () => {
                 className={
                     !nav
                         ? 'hidden'
-                        : 'absolute top-0 left-0 w-full h-[280px] rounded-bl-3xl rounded-br-3xl font-medium bg-background border border-border px-4 py-4 md:hidden flex flex-col z-[200]'
+                        : 'absolute top-0 left-0 w-full h-[330px] rounded-bl-3xl rounded-br-3xl font-medium bg-background border border-border px-4 py-4 md:hidden flex flex-col z-[200]'
                 }
             >
                 <h1 className='font-bold text-xl text-primary mb-6'>Derek Chen</h1>
@@ -63,6 +68,11 @@ const Navbar: React.FC = () => {
                     <li className='py-3 text-lg hover:text-primary duration-300'>
                         <Link onClick={handleClick} href='/#experience'>
                             Experience
+                        </Link>
+                    </li>
+                    <li className='py-3 text-lg hover:text-primary duration-300'>
+                        <Link onClick={handleClick} href='/#education'>
+                            Education
                         </Link>
                     </li>
                     <li className='py-3 text-lg hover:text-primary duration-300'>
