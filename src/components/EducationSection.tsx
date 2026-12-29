@@ -59,9 +59,12 @@ export default function EducationSection() {
                 </div>
                 <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-4'>
                     {coursework
-                        .filter(c => inTab(c, tab))
+                        .filter(c => TABS.some(([id]) => inTab(c, id)))
                         .map((c, i) => (
-                            <div key={`${c.id}-${c.uniqueNumber}-${i}`} className='flex flex-col gap-0.5 pt-3 border-t border-foreground/10'>
+                            <div
+                                key={`${c.id}-${c.uniqueNumber}-${i}`}
+                                className={`${inTab(c, tab) ? 'flex' : 'hidden'} flex-col gap-0.5 pt-3 border-t border-foreground/10`}
+                            >
                                 <span className='font-mono text-xs font-semibold text-primary'>{c.id}</span>
                                 <span className='text-sm md:text-[0.95rem] font-medium text-foreground leading-snug'>{c.name}</span>
                             </div>
